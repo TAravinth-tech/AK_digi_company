@@ -1,0 +1,13 @@
+{
+  "name": "AK Digital Media",
+  "short_name": "AK Digital",
+  "description": "Digital marketing, website development, video production, drone shoots and custom software in Madurai.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#12060d",
+  "theme_color": "#12060d",
+  "icons": [
+    { "src": "/images/favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/images/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

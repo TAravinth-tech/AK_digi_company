@@ -1,0 +1,7 @@
+/* Small additions for the React version (kept separate from the original stylesheet). */
+.hero-video.hidden { display: none; }
+.page-hero.notfound { min-height: 70vh; display: grid; align-items: center; }
+.legal { max-width: 820px; }
+.legal a { color: var(--gold2); }
+.form-note a { color: var(--gold2); }
+html:not(.js) .preloader { display: none; } /* no-JS visitors and crawlers never see the loader */
