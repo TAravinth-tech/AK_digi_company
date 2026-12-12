@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import Seo from "../components/Seo.jsx";
-import { Cta, Counter, Industries, InfoCards, Particles, SectionHead, ServiceCards, Steps, Typed, VisualPanel, WorkGrid } from "../components/ui.jsx";
+import { Cta, Counter, Faq, Industries, InfoCards, Particles, SectionHead, ServiceCards, Steps, TextSections, Typed, VisualPanel, WorkGrid } from "../components/ui.jsx";
 import { SERVICES } from "../data/services.js";
 import { INDUSTRIES, STEPS, WHY, WORKS } from "../data/content.js";
 import { STATIC_PAGES } from "../data/pages.js";
@@ -34,8 +34,8 @@ export default function Home() {
           <div className="hero-content">
             <div className="eyebrow fade-up">Madurai • Creative • Technology • Growth</div>
             <h1>
-              <span className="line-in"><span>Madurai&apos;s Top</span></span>
-              <span className="line-in"><span className="gradient-text">Digital Marketing &amp; Creative Solutions Agency</span></span>
+              <span className="line-in"><span>Digital Marketing Agency in Madurai</span></span>
+              <span className="line-in"><span className="gradient-text">That Connects Marketing, Creative &amp; Technology</span></span>
             </h1>
             <Typed words={WORDS} className="typed-line fade-up" style={{ animationDelay: ".4s" }} />
             <p className="sub-text fade-up" style={{ animationDelay: ".5s" }}>
@@ -69,7 +69,7 @@ export default function Home() {
           <div className="reveal left">
             <div className="eyebrow">About AK Digital Media</div>
             <h2>Your Complete Digital Growth Partner in Madurai</h2>
-            <p className="lead">We are a complete digital solutions and creative media agency helping businesses establish, promote and grow their brands.</p>
+            <p className="lead">{meta.lead}</p>
             <p className="muted">We combine technology, marketing and creative production to build a strong brand presence and generate more customers, all under one roof.</p>
             <div className="check-list">{CHECKS.map((c) => <span key={c}>{c}</span>)}</div>
             <p><Link className="arrow-link" to="/about">Know more about us <span>→</span></Link></p>
@@ -145,6 +145,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <TextSections items={meta.sections} />
+      <Faq faqs={meta.faqs} />
       <Cta />
     </>
   );

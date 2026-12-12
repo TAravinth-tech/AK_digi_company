@@ -5,3 +5,8 @@
 .legal a { color: var(--gold2); }
 .form-note a { color: var(--gold2); }
 html:not(.js) .preloader { display: none; } /* no-JS visitors and crawlers never see the loader */
+
+/* On-page SEO copy cards (H2 + paragraph) */
+.copy-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 22px; }
+.copy-grid .card h2 { font-size: 1.25rem; margin: 0 0 10px; line-height: 1.3; }
+.copy-grid .card p { margin: 0; }

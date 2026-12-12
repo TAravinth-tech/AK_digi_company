@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import Seo from "../components/Seo.jsx";
-import { Cta, Faq, InfoCards, PageHero, SectionHead, VisualPanel } from "../components/ui.jsx";
+import { Cta, Faq, InfoCards, PageHero, SectionHead, TextSections, VisualPanel } from "../components/ui.jsx";
 import { IMG, photo } from "../data/images.js";
 import { WHY } from "../data/content.js";
 import { STATIC_PAGES } from "../data/pages.js";
@@ -8,18 +8,13 @@ import { STATIC_PAGES } from "../data/pages.js";
 const meta = STATIC_PAGES[1];
 const CRUMBS = [["Home", "/"], ["About", "/about"]];
 const APART = ["Complete digital solutions under one roof", "Creative & professional production team", "Customized business solutions", "Result-oriented marketing strategies", "Affordable business packages", "Clear communication and project updates"];
-const FAQS = [
-  { q: "How do I get a quote?", a: "Contact us with your business details, requirements and preferred timeline. We will discuss the scope before sharing a proposal." },
-  { q: "Do you work with businesses outside Madurai?", a: "Yes. We are based in Madurai and can discuss suitable projects with businesses in other locations." },
-  { q: "Can I combine multiple services?", a: "Yes. We can plan a coordinated package of website, marketing, video and software services." },
-];
 
 export default function About() {
   return (
     <>
       <Seo {...meta} path="/about" crumbs={CRUMBS} />
-      <PageHero crumbs={[["About"]]} eyebrow="AK Digital Media • Madurai" title="Your Complete Digital Growth Partner in Madurai"
-        lead="We combine technology, creativity and marketing to help businesses build a strong brand presence and generate meaningful enquiries." image={IMG.hero.about} />
+      <PageHero crumbs={[["About"]]} eyebrow="AK Digital Media • Madurai" title={meta.h1}
+        lead={meta.lead} image={IMG.hero.about} />
       <section className="section">
         <div className="container split">
           <div className="reveal left">
@@ -44,7 +39,8 @@ export default function About() {
           <div className="grid services-grid"><InfoCards items={WHY.slice(0, 6)} /></div>
         </div>
       </section>
-      <Faq faqs={FAQS} />
+      <TextSections items={meta.sections} />
+      <Faq faqs={meta.faqs} />
       <Cta title="Have a project in mind?" eyebrow="Let's Build Something Better" />
     </>
   );

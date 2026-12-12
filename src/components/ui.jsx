@@ -87,6 +87,23 @@ export function InfoCards({ items }) {
   ));
 }
 
+/** On-page SEO copy blocks: [{ h, p }, ...] rendered as H2 + paragraph cards. */
+export function TextSections({ items, eyebrow, title }) {
+  if (!items || !items.length) return null;
+  return (
+    <section className="section">
+      <div className="container">
+        {title && <SectionHead eyebrow={eyebrow} title={title} />}
+        <div className="copy-grid">
+          {items.map(({ h, p }) => (
+            <article className="card reveal" key={h}><h2>{h}</h2><p>{p}</p></article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export function Faq({ faqs }) {
   return (
     <section className="section alt faq">

@@ -1,7 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import NotFound from "./NotFound.jsx";
 import Seo from "../components/Seo.jsx";
-import { Cta, Faq, PageHero, SectionHead, ServiceCards, VisualPanel } from "../components/ui.jsx";
+import { Cta, Faq, PageHero, SectionHead, ServiceCards, TextSections, VisualPanel } from "../components/ui.jsx";
 import { SERVICES } from "../data/services.js";
 import { IMG, serviceImg, photo } from "../data/images.js";
 
@@ -21,7 +21,7 @@ export default function ServiceDetail() {
   const faqs = [...s.faqs, QUOTE_FAQ];
   return (
     <>
-      <Seo title={s.title} desc={s.desc} path={`/${s.slug}`} faqs={faqs}
+      <Seo title={s.title} desc={s.desc} keywords={s.keywords} path={`/${s.slug}`} faqs={faqs}
         crumbs={[["Home", "/"], ["Services", "/services"], [s.name, `/${s.slug}`]]} />
       <PageHero crumbs={[["Services", "/services"], [s.name]]} eyebrow="AK Digital Media • Madurai" title={s.h1} lead={s.lead} image={IMG.hero.services} />
       <section className="section">
@@ -36,6 +36,7 @@ export default function ServiceDetail() {
           <VisualPanel src={photo(s.img, 1100)} fallback={serviceImg(s.slug)} alt={`${s.name} in Madurai`} title={s.name} />
         </div>
       </section>
+      <TextSections items={s.sections} />
       <section className="section alt">
         <div className="container">
           <SectionHead eyebrow="What We Offer" title="Solutions and deliverables">Choose the support that matches your current business requirement.</SectionHead>

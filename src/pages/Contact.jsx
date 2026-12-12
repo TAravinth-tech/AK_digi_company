@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Seo from "../components/Seo.jsx";
 import { IMG } from "../data/images.js";
-import { PageHero } from "../components/ui.jsx";
+import { Faq, PageHero, TextSections } from "../components/ui.jsx";
 import { SERVICES } from "../data/services.js";
 import { STATIC_PAGES } from "../data/pages.js";
 import { SITE } from "../data/site.js";
@@ -32,8 +32,8 @@ export default function Contact() {
   return (
     <>
       <Seo {...STATIC_PAGES[6]} path="/contact" crumbs={[["Home", "/"], ["Contact", "/contact"]]} />
-      <PageHero crumbs={[["Contact"]]} eyebrow="Let's Connect" title="Let's Grow Your Business Together!"
-        lead="Tell us about your business and what you want to achieve. Our team will help you identify the right next step." actions={false} image={IMG.hero.contact} />
+      <PageHero crumbs={[["Contact"]]} eyebrow="Let's Connect" title={STATIC_PAGES[6].h1}
+        lead={STATIC_PAGES[6].lead} actions={false} image={IMG.hero.contact} />
       <section className="section">
         <div className="container contact-grid">
           <div className="reveal left">
@@ -70,6 +70,8 @@ export default function Contact() {
           </div>
         </div>
       </section>
+      <TextSections items={STATIC_PAGES[6].sections.filter((x) => x.h === "What to include in your enquiry")} />
+      <Faq faqs={STATIC_PAGES[6].faqs} />
       <section className="section alt">
         <div className="container">
           <div className="section-head"><h2>Find Us in Madurai</h2><p>{SITE.address}</p></div>

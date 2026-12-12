@@ -20,9 +20,9 @@ export default function Seo(props) {
   const collect = useContext(SeoCollector);
   if (collect) collect(props); // build-time only (render phase)
 
-  const { title, desc, path, crumbs, faqs, noindex = false } = props;
+  const { title, desc, path, crumbs, faqs, keywords, noindex = false } = props;
   useEffect(() => {
-    const seo = buildSeo({ title, desc, path, crumbs, faqs, noindex });
+    const seo = buildSeo({ title, desc, path, crumbs, faqs, keywords, noindex });
     document.title = seo.title;
     seo.meta.forEach(([attr, key, content]) => setMeta(attr, key, content));
 
@@ -38,6 +38,6 @@ export default function Seo(props) {
       document.head.appendChild(s);
     });
     return () => document.head.querySelectorAll("script[data-seo]").forEach((n) => n.remove());
-  }, [title, desc, path, crumbs, faqs, noindex]);
+  }, [title, desc, path, crumbs, faqs, keywords, noindex]);
   return null;
 }
