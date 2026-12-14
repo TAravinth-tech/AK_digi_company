@@ -4,7 +4,7 @@ export const SITE = {
   brand: "AK Digital Media",
   phoneDisplay: "+91 95857 45554",
   phoneTel: "+919585745554",
-  whatsapp: "919585745554",
+  whatsapp: "918608443168",
   email: "akdigitalmedia879@gmail.com",
   address: "Surya Nagar, Alagar Kovil Main Road, Madurai 625007",
   social: {
