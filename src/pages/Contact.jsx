@@ -15,7 +15,7 @@ export default function Contact() {
     e.preventDefault();
     const form = e.currentTarget, f = new FormData(form);
     const g = (k) => (f.get(k) || "").toString().trim();
-    const lines = ["Hello AK Digital Media, I'd like a free consultation.", "", `Name: ${g("name")}`, `Phone: ${g("phone")}`];
+    const lines = ["Hello AK Digi Media, I'd like a free consultation.", "", `Name: ${g("name")}`, `Phone: ${g("phone")}`];
     if (g("email")) lines.push(`Email: ${g("email")}`);
     if (g("business")) lines.push(`Business: ${g("business")}`);
     lines.push(`Service: ${g("service")}`);
@@ -75,7 +75,7 @@ export default function Contact() {
       <section className="section alt">
         <div className="container">
           <div className="section-head"><h2>Find Us in Madurai</h2><p>{SITE.address}</p></div>
-          <iframe className="map-frame reveal" title="Map showing AK Digital Media, Madurai, Tamil Nadu" src={MAP_SRC} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
+          <iframe className="map-frame reveal" title="Map showing AK Digi Media, Madurai, Tamil Nadu" src={MAP_SRC} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
         </div>
       </section>
     </>

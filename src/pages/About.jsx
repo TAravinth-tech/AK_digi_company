@@ -13,7 +13,7 @@ export default function About() {
   return (
     <>
       <Seo {...meta} path="/about" crumbs={CRUMBS} />
-      <PageHero crumbs={[["About"]]} eyebrow="AK Digital Media • Madurai" title={meta.h1}
+      <PageHero crumbs={[["About"]]} eyebrow="AK Digi Media • Madurai" title={meta.h1}
         lead={meta.lead} image={IMG.hero.about} />
       <section className="section">
         <div className="container split">

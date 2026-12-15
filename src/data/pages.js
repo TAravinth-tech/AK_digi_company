@@ -5,11 +5,11 @@ import { SERVICES } from "./services.js";
 export const STATIC_PAGES = [
   {
     "path": "/",
-    "title": "Digital Marketing Agency in Madurai | AK Digital Media",
-    "desc": "Looking for a digital marketing agency in Madurai? AK Digital Media helps businesses with SEO, Google Ads, Meta Ads, websites, social media and creative video.",
+    "title": "Digital Marketing Agency in Madurai | AK Digi Media",
+    "desc": "Looking for a digital marketing agency in Madurai? AK Digi Media helps businesses with SEO, Google Ads, Meta Ads, websites, social media and creative video.",
     "keywords": "digital marketing agency Madurai, digital marketing company Madurai, SEO company Madurai, website development Madurai, social media marketing Madurai, Meta Ads agency Madurai",
     "h1": "Digital Marketing Agency in Madurai That Connects Marketing, Creative & Technology",
-    "lead": "AK Digital Media is a Madurai-based digital marketing and creative technology agency helping businesses build a stronger online presence. From website design and SEO to Meta Ads, Google Ads, social media content, video production and custom software, we connect the work around your business goals.",
+    "lead": "AK Digi Media is a Madurai-based digital marketing and creative technology agency helping businesses build a stronger online presence. From website design and SEO to Meta Ads, Google Ads, social media content, video production and custom software, we connect the work around your business goals.",
     "sections": [
       {
         "h": "Digital services designed around business goals",
@@ -20,7 +20,7 @@ export const STATIC_PAGES = [
         "p": "Explore website development, SEO and local SEO, Google Ads, Meta Ads, social media marketing, video production, AI video creation, graphic design, drone filming, mobile apps and custom software. Choose a focused service or discuss a connected plan."
       },
       {
-        "h": "Why businesses work with AK Digital Media",
+        "h": "Why businesses work with AK Digi Media",
         "p": "One coordinated team for marketing, creative production and technology. Clear project scope, communication during delivery, content planned for the intended audience and practical next steps. We discuss goals and deliverables before recommending a solution."
       },
       {
@@ -34,15 +34,15 @@ export const STATIC_PAGES = [
     ],
     "faqs": [
       {
-        "q": "What services does AK Digital Media provide in Madurai?",
-        "a": "AK Digital Media provides website design and development, SEO, local SEO, digital marketing, Google Ads, Meta Ads, social media marketing, video production, AI video creation, graphic design, drone filming, mobile app development and custom software."
+        "q": "What services does AK Digi Media provide in Madurai?",
+        "a": "AK Digi Media provides website design and development, SEO, local SEO, digital marketing, Google Ads, Meta Ads, social media marketing, video production, AI video creation, graphic design, drone filming, mobile app development and custom software."
       },
       {
-        "q": "Where is AK Digital Media located?",
-        "a": "AK Digital Media is located at Surya Nagar, Alagar Kovil Main Road, Madurai 625007, Tamil Nadu, India."
+        "q": "Where is AK Digi Media located?",
+        "a": "AK Digi Media is located at Surya Nagar, Alagar Kovil Main Road, Madurai 625007, Tamil Nadu, India."
       },
       {
-        "q": "Does AK Digital Media work with businesses outside Madurai?",
+        "q": "Does AK Digi Media work with businesses outside Madurai?",
         "a": "The agency is based in Madurai and can discuss suitable projects from other locations. Availability and project scope are confirmed during the initial discussion."
       },
       {
@@ -50,18 +50,18 @@ export const STATIC_PAGES = [
         "a": "Pricing depends on the services, campaign scope, creative requirements, duration and advertising budget. Share your goals to receive a proposal based on the work required."
       },
       {
-        "q": "How can I contact AK Digital Media?",
+        "q": "How can I contact AK Digi Media?",
         "a": "Call or WhatsApp +91 95857 45554, or email akdigitalmedia879@gmail.com to discuss your website, marketing or creative requirements."
       }
     ]
   },
   {
     "path": "/about",
-    "title": "About AK Digital Media | Digital Agency in Madurai",
-    "desc": "Meet AK Digital Media, a Madurai-based digital marketing, creative media and technology agency. Learn about our services and working approach.",
-    "keywords": "AK Digital Media Madurai, digital marketing agency Madurai, about digital marketing company, Madurai web development company, creative marketing agency Madurai, digital advertising services Madurai",
-    "h1": "About AK Digital Media – Digital Marketing & Creative Agency in Madurai",
-    "lead": "AK Digital Media brings digital marketing, creative production and business technology together for businesses in Madurai. We help organisations plan their online presence, communicate their products and services, and choose practical digital solutions.",
+    "title": "About AK Digi Media | Digital Agency in Madurai",
+    "desc": "Meet AK Digi Media, a Madurai-based digital marketing, creative media and technology agency. Learn about our services and working approach.",
+    "keywords": "AK Digi Media Madurai, digital marketing agency Madurai, about digital marketing company, Madurai web development company, creative marketing agency Madurai, digital advertising services Madurai",
+    "h1": "About AK Digi Media – Digital Marketing & Creative Agency in Madurai",
+    "lead": "AK Digi Media brings digital marketing, creative production and business technology together for businesses in Madurai. We help organisations plan their online presence, communicate their products and services, and choose practical digital solutions.",
     "sections": [
       {
         "h": "Our approach",
@@ -77,16 +77,16 @@ export const STATIC_PAGES = [
       },
       {
         "h": "Our location and service area",
-        "p": "AK Digital Media is based at Surya Nagar, Alagar Kovil Main Road, Madurai 625007, Tamil Nadu, India. We welcome enquiries from Madurai businesses and can discuss suitable projects from other locations."
+        "p": "AK Digi Media is based at Surya Nagar, Alagar Kovil Main Road, Madurai 625007, Tamil Nadu, India. We welcome enquiries from Madurai businesses and can discuss suitable projects from other locations."
       }
     ],
     "faqs": [
       {
-        "q": "What is AK Digital Media?",
-        "a": "AK Digital Media is a digital marketing, creative media and technology agency based in Madurai."
+        "q": "What is AK Digi Media?",
+        "a": "AK Digi Media is a digital marketing, creative media and technology agency based in Madurai."
       },
       {
-        "q": "Can I hire AK Digital Media for only one service?",
+        "q": "Can I hire AK Digi Media for only one service?",
         "a": "Yes. You can enquire about an individual service such as SEO, website development, video production or social media marketing."
       },
       {
@@ -97,11 +97,11 @@ export const STATIC_PAGES = [
   },
   {
     "path": "/services",
-    "title": "Digital Marketing Services in Madurai | AK Digital Media",
-    "desc": "Explore AK Digital Media services in Madurai: SEO, websites, Google and Meta Ads, social media, video production, graphic design and software.",
+    "title": "Digital Marketing Services in Madurai | AK Digi Media",
+    "desc": "Explore AK Digi Media services in Madurai: SEO, websites, Google and Meta Ads, social media, video production, graphic design and software.",
     "keywords": "digital marketing services Madurai, SEO services Madurai, social media marketing Madurai, Google Ads management Madurai, Meta Ads management Madurai, website development services Madurai",
     "h1": "Digital Marketing, Creative Media & Technology Services in Madurai",
-    "lead": "AK Digital Media offers connected digital marketing, creative production and technology services for businesses in Madurai. Start with the service that addresses your immediate business need, then expand when it makes sense.",
+    "lead": "AK Digi Media offers connected digital marketing, creative production and technology services for businesses in Madurai. Start with the service that addresses your immediate business need, then expand when it makes sense.",
     "sections": [
       {
         "h": "Choose a service by your business goal",
@@ -141,16 +141,16 @@ export const STATIC_PAGES = [
   },
   {
     "path": "/portfolio",
-    "title": "Portfolio | Websites, Videos & Creative Work | AK Digital Media",
-    "desc": "Explore the types of website, video, advertising and creative projects AK Digital Media works on. Request relevant examples for your business.",
+    "title": "Portfolio | Websites, Videos & Creative Work | AK Digi Media",
+    "desc": "Explore the types of website, video, advertising and creative projects AK Digi Media works on. Request relevant examples for your business.",
     "keywords": "digital marketing portfolio Madurai, website design portfolio, video production portfolio Madurai, social media marketing projects, graphic design portfolio, business marketing case studies",
-    "h1": "AK Digital Media Portfolio – Websites, Videos & Campaign Creative",
-    "lead": "This portfolio page is intended to present selected work by AK Digital Media. Add only projects the agency has completed or has permission to display. Each published project should explain the client or industry where permitted, the brief, the work delivered and the outcome that can be substantiated.",
+    "h1": "AK Digi Media Portfolio – Websites, Videos & Campaign Creative",
+    "lead": "This portfolio page is intended to present selected work by AK Digi Media. Add only projects the agency has completed or has permission to display. Each published project should explain the client or industry where permitted, the brief, the work delivered and the outcome that can be substantiated.",
     "sections": [],
     "faqs": [
       {
         "q": "Can I see examples relevant to my industry?",
-        "a": "Contact AK Digital Media with your industry and required service to ask about relevant work that can be shared."
+        "a": "Contact AK Digi Media with your industry and required service to ask about relevant work that can be shared."
       },
       {
         "q": "Do portfolio projects include performance results?",
@@ -168,7 +168,7 @@ export const STATIC_PAGES = [
     "desc": "Explore digital marketing, website and creative solutions for real estate, education, healthcare, retail, hospitality and other businesses in Madurai.",
     "keywords": "digital marketing for businesses Madurai, real estate digital marketing Madurai, healthcare digital marketing Madurai, education marketing agency Madurai, small business marketing Madurai, industry specific marketing solutions",
     "h1": "Digital Marketing & Creative Solutions for Different Industries",
-    "lead": "Different industries have different customers, buying cycles and trust requirements. AK Digital Media adapts website, marketing and creative recommendations to the business model and audience rather than using one generic campaign for everyone.",
+    "lead": "Different industries have different customers, buying cycles and trust requirements. AK Digi Media adapts website, marketing and creative recommendations to the business model and audience rather than using one generic campaign for everyone.",
     "sections": [
       {
         "h": "Real estate and property",
@@ -212,8 +212,8 @@ export const STATIC_PAGES = [
   },
   {
     "path": "/process",
-    "title": "Our Project Process | AK Digital Media, Madurai",
-    "desc": "See how AK Digital Media plans website, SEO, advertising and creative projects: discovery, scope, production, review and optimisation.",
+    "title": "Our Project Process | AK Digi Media, Madurai",
+    "desc": "See how AK Digi Media plans website, SEO, advertising and creative projects: discovery, scope, production, review and optimisation.",
     "keywords": "digital marketing process Madurai, website development process, SEO strategy process, digital marketing project workflow, business marketing consultation, website design process Madurai",
     "h1": "A Clear Process for Digital Marketing, Website & Creative Projects",
     "lead": "A defined process helps both sides understand the goal, deliverables, responsibilities and next steps. The exact workflow depends on whether the project is a website, marketing campaign, video production or software build.",
@@ -252,11 +252,11 @@ export const STATIC_PAGES = [
   },
   {
     "path": "/contact",
-    "title": "Contact AK Digital Media | Digital Marketing Agency in Madurai",
-    "desc": "Contact AK Digital Media in Madurai for SEO, websites, digital marketing, Meta Ads, Google Ads, video production and creative services.",
-    "keywords": "contact digital marketing agency Madurai, AK Digital Media contact, digital marketing company Madurai contact, SEO agency Madurai contact, website development Madurai contact, Meta Ads agency Madurai contact",
-    "h1": "Contact AK Digital Media – Madurai",
-    "lead": "Tell us about your business and the service you need. Contact AK Digital Media to discuss website development, SEO, digital marketing, paid ads, social media, video production, graphic design or software requirements.",
+    "title": "Contact AK Digi Media | Digital Marketing Agency in Madurai",
+    "desc": "Contact AK Digi Media in Madurai for SEO, websites, digital marketing, Meta Ads, Google Ads, video production and creative services.",
+    "keywords": "contact digital marketing agency Madurai, AK Digi Media contact, digital marketing company Madurai contact, SEO agency Madurai contact, website development Madurai contact, Meta Ads agency Madurai contact",
+    "h1": "Contact AK Digi Media – Madurai",
+    "lead": "Tell us about your business and the service you need. Contact AK Digi Media to discuss website development, SEO, digital marketing, paid ads, social media, video production, graphic design or software requirements.",
     "sections": [
       {
         "h": "Call or WhatsApp",
@@ -277,7 +277,7 @@ export const STATIC_PAGES = [
     ],
     "faqs": [
       {
-        "q": "How can I contact AK Digital Media?",
+        "q": "How can I contact AK Digi Media?",
         "a": "Call or WhatsApp +91 95857 45554 or email akdigitalmedia879@gmail.com."
       },
       {
@@ -292,11 +292,11 @@ export const STATIC_PAGES = [
   },
   {
     "path": "/privacy",
-    "title": "Privacy Policy | AK Digital Media",
-    "desc": "Read how AK Digital Media handles information shared through enquiries and website communications.",
-    "keywords": "AK Digital Media privacy policy, website privacy policy, personal information privacy, data protection policy, contact form data privacy, website user privacy",
+    "title": "Privacy Policy | AK Digi Media",
+    "desc": "Read how AK Digi Media handles information shared through enquiries and website communications.",
+    "keywords": "AK Digi Media privacy policy, website privacy policy, personal information privacy, data protection policy, contact form data privacy, website user privacy",
     "h1": "Privacy Policy",
-    "lead": "This page explains the basic privacy approach for information you choose to share with AK Digital Media through calls, email, WhatsApp or website enquiries.",
+    "lead": "This page explains the basic privacy approach for information you choose to share with AK Digi Media through calls, email, WhatsApp or website enquiries.",
     "sections": [],
     "faqs": [],
     "sitemap": false
@@ -310,5 +310,5 @@ export const ALL_PAGES = [
   ...SERVICES.map((s) => ({ path: serviceUrl(s.slug), title: s.title, desc: s.desc, keywords: s.keywords })),
 ];
 
-export const NOT_FOUND = { title: "Page Not Found | AK Digital Media", desc: "Page not found.", noindex: true };
+export const NOT_FOUND = { title: "Page Not Found | AK Digi Media", desc: "Page not found.", noindex: true };
 export const pageFor = (path) => ALL_PAGES.find((p) => p.path === path);

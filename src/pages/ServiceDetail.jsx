@@ -23,7 +23,7 @@ export default function ServiceDetail() {
     <>
       <Seo title={s.title} desc={s.desc} keywords={s.keywords} path={`/${s.slug}`} faqs={faqs}
         crumbs={[["Home", "/"], ["Services", "/services"], [s.name, `/${s.slug}`]]} />
-      <PageHero crumbs={[["Services", "/services"], [s.name]]} eyebrow="AK Digital Media • Madurai" title={s.h1} lead={s.lead} image={IMG.hero.services} />
+      <PageHero crumbs={[["Services", "/services"], [s.name]]} eyebrow="AK Digi Media • Madurai" title={s.h1} lead={s.lead} image={IMG.hero.services} />
       <section className="section">
         <div className="container split">
           <div className="reveal left">
@@ -45,7 +45,7 @@ export default function ServiceDetail() {
       </section>
       <section className="section">
         <div className="container">
-          <SectionHead eyebrow="Why AK Digital Media" title="A reliable partner from planning to delivery." />
+          <SectionHead eyebrow="Why AK Digi Media" title="A reliable partner from planning to delivery." />
           <div className="grid services-grid">
             {WHY.map(([t, d]) => <div className="card reveal" key={t}><div className="icon-box">✦</div><h3>{t}</h3><p>{d}</p></div>)}
           </div>

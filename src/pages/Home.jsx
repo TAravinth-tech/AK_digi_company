@@ -67,14 +67,14 @@ export default function Home() {
       <section className="section">
         <div className="container split">
           <div className="reveal left">
-            <div className="eyebrow">About AK Digital Media</div>
+            <div className="eyebrow">About AK Digi Media</div>
             <h2>Your Complete Digital Growth Partner in Madurai</h2>
             <p className="lead">{meta.lead}</p>
             <p className="muted">We combine technology, marketing and creative production to build a strong brand presence and generate more customers, all under one roof.</p>
             <div className="check-list">{CHECKS.map((c) => <span key={c}>{c}</span>)}</div>
             <p><Link className="arrow-link" to="/about">Know more about us <span>→</span></Link></p>
           </div>
-          <VisualPanel src={photo("office", 1100)} fallback={IMG.homeAbout} alt="Website, video, marketing, drone and software services connected around AK Digital Media"
+          <VisualPanel src={photo("office", 1100)} fallback={IMG.homeAbout} alt="Website, video, marketing, drone and software services connected around AK Digi Media"
             title="One partner. Multiple capabilities." sub="From strategy to execution." />
         </div>
       </section>

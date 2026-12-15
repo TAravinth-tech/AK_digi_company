@@ -9,7 +9,7 @@ export default function FloatingActions() {
     <>
       <a className="call-fab" href={`tel:${SITE.phoneTel}`} aria-label={`Call ${SITE.brand}`}>✆</a>
       <button className={`to-top${show ? " show" : ""}`} aria-label="Back to top" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>↑</button>
-      <a className="whatsapp" href={`https://wa.me/${SITE.whatsapp}?text=Hello%20AK%20Digital%20Media`} target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+      <a className="whatsapp" href={`https://wa.me/${SITE.whatsapp}?text=Hello%20AK%20Digi%20Media`} target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={WA_PATH} /></svg>
       </a>
     </>

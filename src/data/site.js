@@ -1,7 +1,7 @@
 // Single source of truth for business details. Edit here only.
 export const SITE = {
   base: "https://www.akdigimedia.com", // <-- your real domain (used for canonical URLs, sitemap, schema)
-  brand: "AK Digital Media",
+  brand: "AK Digi Media",
   phoneDisplay: "+91 95857 45554",
   phoneTel: "+919585745554",
   whatsapp: "918608443168",
